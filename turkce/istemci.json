@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "schneider-vijeo": {
+      "command": "C:\\MCP\\Schneider-Vijeo-HMI-MCP\\turkce\\paket-v1.0.0\\vijeo-mcp\\vijeo-mcp.exe",
+      "args": [
+        "--profile",
+        "offline"
+      ]
+    }
+  }
+}

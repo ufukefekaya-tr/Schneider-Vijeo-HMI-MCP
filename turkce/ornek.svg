@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="202" viewBox="0 0 1040 202" role="img">
+<title>TankLevel değişkenine bağlı temsili seviye göstergesi</title>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#324457"/></pattern></defs>
+<rect width="1040" height="202" rx="14" fill="#0c1826"/>
+<rect x="504" y="12" width="520" height="178" fill="url(#grid)"/>
+<rect x="33" y="39" width="7" height="17" rx="2" fill="#49dbd7"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="53" y="54" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#49dbd7" font-weight="700">VIJEO-DESIGNER 6.3</text>
+<text x="32" y="109" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" fill="#f8fbff" font-weight="700">Depo seviye ekranı</text>
+<text x="34" y="156" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#a8bbce" font-weight="500">HMI   /   .vdz</text>
+<rect x="565" y="33" width="403" height="136" rx="6" fill="#102234" stroke="#486479" stroke-width="2"/>
+<text x="591" y="78" text-anchor="start" font-family="DejaVu Sans Mono, monospace" font-size="23" fill="#d8e6f4" font-weight="500">TankLevel</text>
+<text x="938" y="80" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#49dbd7" font-weight="700">64 %</text>
+<rect x="592" y="105" width="347" height="31" rx="4" fill="#193347" stroke="#34566a" stroke-width="2"/>
+<rect x="596" y="109" width="217" height="23" rx="2" fill="#49dbd7" stroke="#49dbd7" stroke-width="2"/>
+</g>
+</svg>
